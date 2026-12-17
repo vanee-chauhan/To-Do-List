@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="A simple and interactive To-Do List application to manage daily tasks.">
+
+    <title>My To-Do List</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="todo-container">
+
+        <header class="header">
+            <h1>My To-Do List</h1>
+            <p>Organize your day, one task at a time.</p>
+        </header>
+
+        <!-- Add Task Section -->
+        <form id="taskForm" class="task-form">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="What do you need to do?"
+                aria-label="Enter a new task"
+                maxlength="150"
+                required
+            >
+
+            <button type="submit" id="addTaskBtn">
+                + Add Task
+            </button>
+
+        </form>
+
+        <!-- Task Filters -->
+        <section class="filter-section" aria-label="Task filters">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="active">
+                Active
+            </button>
+
+            <button class="filter-btn" data-filter="completed">
+                Completed
+            </button>
+
+        </section>
+
+        <!-- Task List -->
+        <section class="task-section">
+
+            <ul id="taskList" class="task-list" aria-live="polite">
+            </ul>
+
+            <p id="emptyMessage" class="empty-message">
+                No tasks yet. Add your first task!
+            </p>
+
+        </section>
+
+        <!-- Task Footer -->
+        <footer class="footer">
+
+            <p id="taskCount">0 tasks remaining</p>
+
+            <button id="clearCompletedBtn" class="clear-btn">
+                Clear Completed
+            </button>
+
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
